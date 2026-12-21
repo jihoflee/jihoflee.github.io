@@ -12,37 +12,56 @@
 </style>
 </head>
 <body>
-<!-- 원본: docs/PRIVACY.md. 그 문서를 고치면 이 파일도 같이 고친다. 시행일을 게시일에 맞춰 확인한다. -->
+<!-- 원본: docs/PRIVACY.md. tools/privacy_html.py 로 만든다. 시행일을 게시일에 맞춰 확인한다. -->
 <h1>킥 러시 (Kick Rush) — 개인정보처리방침</h1>
 
 <p><a href="#en">English</a></p>
 
-<p><strong>시행일: 2026-12-07</strong> · <strong>운영자: 지호</strong> · <strong>문의: 3445jh@gmail.com</strong></p>
-
-<p>킥 러시(Kick Rush, 이전 이름 Fit Eleven, 이하 "앱")은 오프라인 싱글플레이 아케이드 축구 게임입니다. 운영자는 서버를 운영하지 않으며, 회원가입·로그인이 없고, 이름·이메일·전화번호·정확한 위치 같은 개인정보를 직접 수집하지 않습니다.</p>
+<p><strong>시행일: 2026-12-21</strong> · <strong>운영자: 지호</strong> · <strong>문의: 3445jh@gmail.com</strong> · 이전 판 시행일: 2026-12-07</p>
+<p>킥 러시(Kick Rush, 이전 이름 Fit Eleven, 이하 "앱")은 오프라인 싱글플레이 축구 게임입니다. 운영자는 서버를 운영하지 않으며, 회원가입·로그인이 없고, 이름·이메일·전화번호·정확한 위치 같은 개인정보를 직접 수집하지 않습니다.</p>
+<p>이 방침은 앱의 두 판에 함께 적용됩니다. <strong>3.0.0 이후(구단판)</strong> 는 선수를 영입하고 키우는 구단 컵과 친선전으로 이루어져 있습니다. <strong>2.0.1 이전(영웅판)</strong> 은 영웅 한 명을 고르는 컵 도전 게임입니다. 판마다 다른 내용은 따로 적었습니다.</p>
 
 <h3>1. 기기에만 저장되는 정보</h3>
 <ul>
-  <li>고른 영웅과 성장, 컵 도전 진행, 클럽하우스·훈련 단계, 설정(소리·진동) 같은 <strong>게임 진행 정보</strong>는 기기 안에만 저장됩니다. 운영자는 이 정보를 받지 않습니다.</li>
+  <li><strong>게임 진행 정보</strong>는 기기 안에만 저장됩니다. 운영자는 이 정보를 받지 않습니다.
+<ul>
+    <li>3.0.0 이후: 내 구단의 선수·훈련·영입 기록과 구단 컵 진행, 광고 보상 처리 기록(추가 스카우트·컵 재도전·특별훈련, 지급되면 지우는 임시 기록), 설정(소리·진동).</li>
+    <li>2.0.1 이전: 고른 영웅과 성장, 컵 도전 진행, 클럽하우스·훈련 단계, 설정.</li>
+    <li>3.0.0으로 업데이트해도 2.0.1의 진행 파일은 지우거나 바꾸지 않고 기기에 그대로 남습니다. 3.0.0은 그 파일을 읽지 않습니다.</li>
+  </ul></li>
+  <li>친선전 결과는 앱을 실행하는 동안에만 보여 주고 파일로 저장하지 않습니다.</li>
   <li>게임 진행에는 <strong>기기의 현재 시각</strong>을 쓰지 않습니다.</li>
 </ul>
 
 <h3>2. 광고 (Google AdMob)</h3>
 <ul>
-  <li>앱에는 <strong>보상형 광고</strong>가 있습니다. 컵 도전 중 패배했을 때 부활하려고 사용자가 버튼을 눌러야만 광고를 보여 주고, 경기 중에는 광고가 나오지 않습니다.</li>
-  <li>광고를 위해 앱은 <strong>Google 모바일 광고 SDK(AdMob)</strong> 를 사용합니다. 이 SDK 는 광고 제공·측정·부정 사용 방지를 위해 <strong>광고 ID</strong>, 대략적인 위치(IP 주소 기반), 기기·앱 정보, 광고 상호작용, 오류·진단 정보를 수집하고 Google 과 공유할 수 있습니다. 수집·이용은 Google 의 정책을 따릅니다: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a> · <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
-  <li><strong>동의</strong>: 유럽경제지역(EEA)·영국 등 동의가 필요한 지역에서는 처음 실행할 때 Google 의 동의 관리 도구(UMP)가 광고 동의 여부를 묻습니다. 설정 화면의 "광고 개인정보 설정"에서 선택을 바꿀 수 있습니다.</li>
+  <li>앱에는 <strong>보상형 광고</strong>가 있습니다. 광고는 사용자가 버튼을 직접 눌렀을 때만 보여 주고, 경기 중에는 광고가 나오지 않습니다.
+<ul>
+    <li>3.0.0 이후: 다음 세 버튼 중 하나를 눌렀을 때. 돈을 내고 사는 아이템은 없습니다.
+      <ul>
+        <li>선수 영입 화면의 <strong>"추가 스카우트"</strong>: 고른 포지션의 후보 1명이 늘어납니다. 능력과 유형은 무작위입니다.</li>
+        <li>구단 컵에서 처음 졌을 때의 <strong>"광고 보고 같은 경기 재도전"</strong>: 같은 상대와 같은 경기를 한 번 더 합니다(컵당 1회). 승리를 주지는 않습니다.</li>
+        <li>재도전 뒤 컵에서 탈락하고 조건을 충족했을 때의 <strong>"광고 보고 특별훈련 1회"</strong>: 화면에 표시된 선수 한 명이 훈련 1회를 받습니다.</li>
+      </ul></li>
+    <li>광고를 끝까지 보지 않았거나 불러오지 못하면 보상도 없고 기회도 쓰지 않습니다. 광고를 보지 않아도 게임은 계속할 수 있습니다.</li>
+    <li>2.0.1 이전: 컵 도전 중 패배했을 때 부활하려고 버튼을 눌렀을 때.</li>
+  </ul></li>
+  <li>광고를 위해 앱은 <strong>Google 모바일 광고 SDK(AdMob)</strong> 를 사용합니다. 앱을 실행하면 동의 확인(아래) 뒤에 SDK 를 켜고, 버튼을 누르면 바로 보여 줄 수 있도록 광고 하나를 미리 불러 둡니다. 그래서 광고를 보지 않더라도 SDK 가 광고 요청에 필요한 정보를 보낼 수 있습니다. 이 SDK 는 광고 제공·측정·부정 사용 방지를 위해 <strong>광고 ID</strong>, 대략적인 위치(IP 주소 기반), 기기·앱 정보, 광고 상호작용, 오류·진단 정보를 수집하고 Google 과 공유할 수 있습니다. 수집·이용은 Google 의 정책을 따릅니다: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a> · <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+  <li><strong>동의</strong>: 유럽경제지역(EEA)·영국 등 동의가 필요한 지역에서는 처음 실행할 때 Google 의 동의 관리 도구(UMP)가 광고 동의 여부를 묻고, 광고 요청이 허용된 뒤에만 SDK 를 켭니다. 설정 화면의 "광고 개인정보 설정"에서 선택을 바꿀 수 있습니다.</li>
   <li><strong>광고 ID 관리</strong>: 안드로이드 설정 → 개인정보 보호 → 광고에서 광고 ID 를 재설정하거나 맞춤 광고를 끌 수 있습니다. (광고 ID 를 삭제하면 SDK 가 0 으로 된 ID 를 받습니다.)</li>
 </ul>
 
 <h3>2-1. 앱 평가 요청 (Google Play 인앱 리뷰)</h3>
 <ul>
-  <li>게임을 어느 정도 진행한 뒤 <strong>한 번</strong>, 앱이 Google Play 의 <strong>인앱 리뷰 API</strong> 로 평가(평점·리뷰) 창을 요청할 수 있습니다. 창은 Google Play 가 띄우고 처리하며, 앱은 평점·리뷰 내용을 받지 않고 <strong>운영자 서버로 아무것도 보내지 않습니다</strong>. 창이 실제로 뜰지(횟수 제한 포함)는 Google 이 정합니다.</li>
-  <li>평가 요청은 광고·보상과 이어지지 않고, 평가를 하지 않아도 아무 차이가 없습니다. 앱이 요청한 횟수(숫자 하나)만 기기의 설정에 저장됩니다.</li>
+  <li>앱은 Google Play 의 <strong>인앱 리뷰 API</strong> 로 평가(평점·리뷰) 창을 <strong>기기마다 최대 한 번</strong> 요청할 수 있습니다. 3.0.0 이후: 구단 컵에서 처음 우승하고 구단 홈으로 돌아왔을 때. 2.0.1 이전: 게임을 어느 정도 진행한 뒤. 이미 한 번 요청했다면 다시 요청하지 않습니다.</li>
+  <li>창은 Google Play 가 띄우고 처리하며, 앱은 평점·리뷰 내용을 받지 않고 <strong>운영자 서버로 아무것도 보내지 않습니다</strong>. 창이 실제로 뜰지(횟수 제한 포함)는 Google 이 정합니다. 평가 요청은 광고·보상과 이어지지 않고, 평가를 하지 않아도 게임에 아무 차이가 없습니다. 앱이 요청한 횟수(숫자 하나)만 기기의 설정에 저장됩니다.</li>
+  <li>설정 화면의 "게임 평가하기"를 누르면 Google Play 의 앱 페이지가 열립니다(직접 누를 때만).</li>
 </ul>
 
 <h3>3. 백업</h3>
-<p>기기에서 <strong>구글 자동 백업</strong>이 켜져 있으면 안드로이드가 게임 진행 정보와 설정을 사용자의 구글 계정(Google Drive 의 앱 데이터 백업)에 올릴 수 있습니다. 즉시 올라가지 않고, 시점은 안드로이드가 정합니다. 같은 구글 계정의 새 기기나 재설치한 기기에서만 복원됩니다. 진행 중이던 경기는 백업되지 않습니다. 이 백업은 Google 이 운영하며 운영자는 접근할 수 없습니다. 안드로이드 설정 → Google → 백업에서 끌 수 있습니다.</p>
+<ul>
+  <li>기기에서 <strong>구글 자동 백업</strong>이 켜져 있으면 안드로이드가 게임 진행 정보와 설정을 사용자의 구글 계정(Google Drive 의 앱 데이터 백업)에 올릴 수 있습니다. 즉시 올라가지 않고, 시점은 안드로이드가 정합니다. 같은 구글 계정의 새 기기나 재설치한 기기에서만 복원됩니다. 진행 중이던 경기와 광고 보상 처리 기록(추가 스카우트·컵 재도전·특별훈련)은 백업되지 않습니다. 이 백업은 Google 이 운영하며 운영자는 접근할 수 없습니다. 안드로이드 설정 → Google → 백업에서 끌 수 있습니다.</li>
+</ul>
 
 <h3>4. 운영자가 수집하지 않는 것</h3>
 <p>계정, 이메일, 연락처, 정확한 위치, 사진·파일, 마이크·카메라, 결제 정보(앱에는 결제가 없습니다), 분석·충돌 보고 SDK 데이터.</p>
@@ -54,7 +73,7 @@
 <p>앱은 만 13세 미만 어린이를 대상으로 하지 않으며, 어린이로부터 개인정보를 의도적으로 수집하지 않습니다.</p>
 
 <h3>7. 방침의 변경</h3>
-<p>방침이 바뀌면 이 주소의 문서를 고치고 시행일을 바꿉니다. 중요한 변경은 앱 업데이트 설명에 알립니다.</p>
+<p>방침이 바뀌면 이 주소의 문서를 고치고 시행일을 바꿉니다. 중요한 변경은 앱 업데이트 설명에 알립니다. 2026-12-21 판: 3.0.0 구단판의 보상형 광고 세 곳(추가 스카우트·컵 재도전·특별훈련)과 저장·백업 내용, 앱 평가 요청을 더하고, 판별로 다른 내용을 나눴습니다.</p>
 
 <h3>8. 문의</h3>
 <p>3445jh@gmail.com</p>
@@ -63,26 +82,17 @@
 
 <h1 id="en">Kick Rush — Privacy Policy</h1>
 
-<p><strong>Effective date: 2026-12-07</strong> · <strong>Operator: Jiho</strong> · <strong>Contact: 3445jh@gmail.com</strong></p>
-
-<p>Kick Rush (formerly Fit Eleven, "the app") is an offline single-player arcade football game. The operator runs no server, the app has no sign-in, and the operator does not collect names, e-mail addresses, phone numbers or precise location.</p>
-
-<p><strong>Stored only on your device.</strong> Game progress (chosen hero and its growth, cup runs, clubhouse and training levels, settings) stays on the device. The app does not use the device clock for gameplay.</p>
-
-<p><strong>Ads (Google AdMob).</strong> The app shows rewarded ads only when you tap a button to revive after losing a cup match; never during a match. To serve and measure ads, the Google Mobile Ads SDK may collect and share with Google the advertising ID, approximate location (from IP address), device and app information, ad interactions and diagnostics. See <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a> and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. In the EEA, UK and other regions that require consent, Google's consent tool (UMP) asks on first launch; you can change your choice under Settings → "Ad privacy settings". You can reset or delete your advertising ID in Android Settings → Privacy → Ads.</p>
-
-<p><strong>In-app review (Google Play).</strong> Once you have played for a while, the app may ask Google Play to show its in-app review sheet, one time. Google Play shows and handles the sheet; the app receives no rating or review text and sends nothing to the operator's servers. Whether the sheet actually appears (including quota limits) is up to Google. The request is not tied to ads or rewards. Only the number of requests made is stored on the device, in settings.</p>
-
-<p><strong>Backup.</strong> If Google backup is on, Android may back up game progress and settings to your Google account (app-data backup on Google Drive). It is not immediate, it restores only on a new or reinstalled device with the same Google account, and a match in progress is not backed up. Google operates this backup; the operator cannot access it. You can turn it off in Android Settings → Google → Backup.</p>
-
+<p><strong>Effective date: 2026-12-21</strong> · <strong>Operator: Jiho</strong> · <strong>Contact: 3445jh@gmail.com</strong> · Previous version effective: 2026-12-07</p>
+<p>Kick Rush (formerly Fit Eleven, "the app") is an offline single-player football game. The operator runs no server, the app has no sign-in, and the operator does not collect names, e-mail addresses, phone numbers or precise location.</p>
+<p>This policy covers both versions of the app: <strong>3.0.0 and later (club version)</strong>, built around club cups and friendlies where you sign and develop players, and <strong>2.0.1 and earlier (hero version)</strong>, a cup game played with one chosen hero. Where they differ, both are described.</p>
+<p><strong>Stored only on your device.</strong> Game progress stays on the device. In 3.0.0 and later: your club's players, training and signings, club cup progress, temporary records used to deliver ad rewards (extra scout, cup retry, special training; deleted once delivered), and settings. In 2.0.1 and earlier: the chosen hero and its growth, cup runs, clubhouse and training levels, and settings. Updating to 3.0.0 leaves 2.0.1's progress files on the device untouched; 3.0.0 does not read them. Friendly results are shown only while the app is running and are not saved to a file. The app does not use the device clock for gameplay.</p>
+<p><strong>Ads (Google AdMob).</strong> The app shows rewarded ads only when you tap a button, never during a match. In 3.0.0 and later, from one of three buttons: "Extra scout" on the signing screen (one more candidate of the position you chose, with random ability and type); after your first loss in a club cup, "Watch an ad to replay the same match" (the same opponent once more, once per cup; it never grants a win); and, after you are knocked out of a cup following the retry and meet the conditions, "Watch an ad for one special training" (one training for the player shown). If an ad is not watched to the end or cannot load, nothing is given and the chance is not used; the game goes on without ads. Nothing is sold for money. In 2.0.1 and earlier: when you tap to revive after losing a cup match. When the app starts it turns on the Google Mobile Ads SDK after the consent check below and preloads one ad so it can be shown at once, so the SDK may send ad-request data even if you never watch an ad. To serve and measure ads, the Google Mobile Ads SDK may collect and share with Google the advertising ID, approximate location (from IP address), device and app information, ad interactions and diagnostics. See <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a> and <a href="https://policies.google.com/privacy.">https://policies.google.com/privacy.</a> In the EEA, UK and other regions that require consent, Google's consent tool (UMP) asks on first launch, and the SDK starts only once ad requests are allowed; you can change your choice under Settings → "Ad privacy settings". You can reset or delete your advertising ID in Android Settings → Privacy → Ads.</p>
+<p><strong>In-app review (Google Play).</strong> The app may ask Google Play to show its in-app review sheet at most once per device. In 3.0.0 and later: when you return to the club home after your first club cup title. In 2.0.1 and earlier: once you have played for a while. If it has already asked, it does not ask again. Google Play shows and handles the sheet; the app receives no rating or review text and sends nothing to the operator's servers. Whether the sheet actually appears (including quota limits) is up to Google. The request is not tied to ads or rewards, and not rating changes nothing in the game. Only the number of requests made is stored on the device, in settings. "Rate the game" in Settings opens the app's Google Play page, only when you tap it.</p>
+<p><strong>Backup.</strong> If Google backup is on, Android may back up game progress and settings to your Google account (app-data backup on Google Drive). It is not immediate, it restores only on a new or reinstalled device with the same Google account, and a match in progress or the ad-reward records (extra scout, cup retry, special training) are not backed up. Google operates this backup; the operator cannot access it. You can turn it off in Android Settings → Google → Backup.</p>
 <p><strong>Not collected by the operator:</strong> accounts, e-mail, contacts, precise location, photos or files, microphone or camera, payment data (the app has no purchases), analytics or crash-reporting SDK data.</p>
-
 <p><strong>Retention and deletion.</strong> Uninstalling the app or clearing its data deletes game data from the device. Backups can be deleted from your Google account's backup settings. Ad data retention is governed by Google's policies.</p>
-
 <p><strong>Children.</strong> The app is not directed to children under 13 and does not knowingly collect personal information from children.</p>
-
-<p><strong>Changes.</strong> Changes will be published at this address with a new effective date.</p>
-
+<p><strong>Changes.</strong> Changes will be published at this address with a new effective date. Version of 2026-12-21: adds the 3.0.0 club version's three rewarded-ad placements (extra scout, cup retry, special training), its stored and backed-up data and the in-app review request, and separates what differs between versions.</p>
 <p><strong>Contact.</strong> 3445jh@gmail.com</p>
 </body>
 </html>
